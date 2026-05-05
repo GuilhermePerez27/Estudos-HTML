@@ -1,0 +1,83 @@
+.textos {
+    color:rgb(255, 254, 254);
+    background-color: rgb(13, 13, 14);
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+}
+
+.sites {
+    margin-top: 0;
+    background-color: rgb(31, 31, 31);
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 0;
+    padding: 0px;
+    list-style-type: none;
+}
+
+.sites li :hover{
+    background-color: rgb(255, 252, 252);
+    color: rgb(255, 255, 255);
+}
+
+hr {
+    margin: 0;
+    border: none;
+    border-top: 1px solid rgb(0, 0, 0);
+}
+
+.sites a {
+    display: block;
+    padding: 20px 25px;
+    
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+.boxMaior {
+    flex: 3;
+    flex-direction: column;
+}
+.boxMenor {
+    flex:2;
+}
+
+.boxMenor img {
+    display: block;
+    width: 100%;
+    border: 2px solid rgb(255, 255, 255);
+}
+
+.boxMaior, .boxMenor {
+    min-width: 0; 
+}
+
+.container {
+    display: flex;
+}
+
+.container {
+    padding: 10px;
+    background-color: rgb(31, 31, 31);
+    color: rgb(255, 255, 255);
+}
+
+footer {
+    text-align: center;
+    font-size: 0.8em;
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
+    padding: 20px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(255, 255, 255);
+}
